@@ -186,6 +186,9 @@ https://github.com/noshhslayy/liwa365
 
 ## 8. Supporting Evidence
 
+All supporting screenshots are available in the evidence folder
+of this GitHub repository.
+
 ### Figure 1 — Visitor Interest Registration
 
 ![Visitor Interest](evidence/visitor%20interest.png)
