@@ -1,0 +1,6 @@
+# LIWA 365 — Milestone 3
+1. Replace repository index.html with supplied file. Open in browser (prefer deployed GitHub Pages). Local mode works without account; data is browser-specific.
+2. Optional shared mode: create Supabase project, open SQL Editor, run setup.sql once. In config.js fill url with project URL and key with publishable/anon key (never service role or secret). Commit and push. Refresh website. Check storage status.
+3. Register visitor interest for a date, experience and budget. Submit host proposal for same date and experience. Evaluate proposal. Refresh on second device in shared mode. Interest is not a booking. No personal data should be entered. Public anonymous demo is vulnerable to spam and duplicate entries; do not use for production. Shared records are publicly readable through the snapshot RPC; only anonymous scenario fields are stored. Owner can clear test records via SQL Editor; local clear does not delete shared records.
+4. Run `node engine-test.js` for seven calculation assertions. SQL and live browser integration have not been verified. Test before submitting.
+5. Conduct real participant testing using TESTING.md; do not invent evidence. Commit and push files; verify live link.
